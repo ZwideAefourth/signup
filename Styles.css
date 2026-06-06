@@ -1,0 +1,102 @@
+                    * {
+                        padding: 0;
+                        margin: 0;
+                    }
+                    
+                    body {
+                        background-color: #ac493e;
+                        display: grid;
+                        width: 100%;
+                        font-size: larger;
+                        justify-content: center;
+                        text-decoration-thickness: 50px;
+                    }
+                    
+                    .main {
+                        border: solid slategrey;
+                        border-radius: 5px;
+                        padding: 50px;
+                        display: inline-block;
+                        background-color: rgb(168, 128, 78);
+                    }
+                    
+                    .main-content {
+                        gap: 12rem;
+                        justify-content: center;
+                        text-align: center;
+                        display: flexbox;
+                    }
+                    
+                    .input {
+                        display: block;
+                        background-color: #c7c495;
+                        padding: 10px;
+                        gap: 15px;
+                        cursor: pointer;
+                        padding-top: 1rem;
+                        display: grid;
+                    }
+                    
+                     ::placeholder {
+                        font-size: 1rem;
+                        border-radius: 50px;
+                        text-align: center;
+                    }
+                    
+                    h1 {
+                        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                        font-size: 50px;
+                        font-weight: 600;
+                    }
+                    
+                    p {
+                        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                    }
+                    
+                    button {
+                        background-color: #c7c495;
+                        margin: 5px;
+                        padding: 1px;
+                        border: 2px solid transparent;
+                        border-radius: 8px;
+                        letter-spacing: 1px;
+                        font-weight: 400;
+                        transition: 0, 3s ease;
+                        text-align: center;
+                        font-size: large;
+                        cursor: pointer;
+                        outline: solid #ac493e 1px;
+                    }
+                    
+                    #or {
+                        display: block;
+                        position: center;
+                        text-decoration: underline;
+                    }
+                    
+                     ::-webkit-scrollbar {
+                        margin: 5px;
+                    }
+                    
+                     ::-webkit ::-webkit-scrollbar-thumb {
+                        background-color: blueviolet;
+                    }
+                    
+                    .social-icons {
+                        text-align: center;
+                        padding-bottom: 25px;
+                        color: #ac493e;
+                        text-align: center;
+                        position: initial;
+                    }
+                    
+                    .social-icons a {
+                        font-size: 24px;
+                        color: #ac493e;
+                        width: 40px;
+                        height: 40px;
+                        line-height: 38px;
+                        display: inline-block;
+                        text-align: center;
+                        margin: 0 8px;
+                    }
